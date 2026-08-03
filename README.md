@@ -1,4 +1,4 @@
-# Mini Inference Engine (v2)
+# InferRT (v2)
 
 A C project that simulates a small multi-layer neural network inference pipeline:
 create an input tensor, choose a model, and run it through several layers —
