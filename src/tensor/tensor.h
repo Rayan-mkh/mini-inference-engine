@@ -9,6 +9,6 @@ float *data;
 } tensor;
 
 void* allocate(int size);
-tensor* create_tensor();
+tensor* create_tensor(int required_columns);
 
 #endif

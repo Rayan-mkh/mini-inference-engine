@@ -1,7 +1,19 @@
-#ifndef WEIGHTS_H
-#define WEIGHTS_H
+#ifndef LOAD_MODEL_H
+#define LOAD_MODEL_H
 
+typedef struct {
+int rows;
+int cols;
+int activation; 
+float *weights;
+} Layer;
 
-int load_matrice(const char *bin_path, float matrice[3][3]);
+typedef struct {
+int num_layers;
+Layer *layers;
+} Model;
 
-#endif 
+Model* load_model(const char *bin_path);
+void free_model(Model *model);
+
+#endif

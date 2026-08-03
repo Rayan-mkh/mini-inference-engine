@@ -1,7 +1,10 @@
 #ifndef MULTPLICATION_H
 #define MULTPLICATION_H
 
-void multiplication(float input[3][3], float wgh[3][3], float output[3][3]);
+
+int multiplication(float *input, int input_rows, int input_cols,
+                    float *wgh, int wgh_rows, int wgh_cols,
+                    float *output);
 
 
 #endif

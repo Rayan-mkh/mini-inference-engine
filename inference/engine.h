@@ -1,6 +1,10 @@
 #ifndef ENGINE_H
 #define ENGINE_H
 
-void run_inference(float input_tes[3][3], float wht[3][3], float output[3][3]);
+#include "../utils/load_model.h"
+
+int run_inference(float *input, int input_rows, int input_cols,
+                   Model *model,
+                   float **final_output, int *output_rows, int *output_cols);
 
 #endif
